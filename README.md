@@ -8,7 +8,7 @@ This is a menu bar app (Mac) and a tray app (Windows). It shows notifications fo
 
 1. Choose **Instellingen…** (Settings) in the menu.
 2. Enter the **Huurklaar API address**.
-3. Enter the **notification key** (Huurklaar > My profile > Notifications).
+3. Enter the **notification key** (Huurklaar > Settings > Desktop app).
 
 The app fills in the production address by default. If you use the test environment or a local environment, replace the address with the address from the table below. The app stores the address in `~/Library/Application Support/Huurklaar Meldingen/config.json` (Mac) or `%APPDATA%\Huurklaar Meldingen\config.json` (Windows). The app stores the key only in the Keychain (Mac) or the Windows Credential Manager. It never stores the key in a file or a log. The app accepts only `https`, except for localhost.
 
@@ -18,11 +18,11 @@ The app fills in the production address by default. If you use the test environm
 | Test (DEV) | https://app-dev.huurklaar.be | `https://gqncu23i4i.execute-api.eu-central-1.amazonaws.com` |
 | Local development | http://localhost:5173 | `http://localhost:3000` |
 
-A key belongs to one environment. Create the key in the app of the same environment as the address. The page Huurklaar > My profile > Notifications also shows the correct address, with a copy button.
+A key belongs to one environment. Create the key in the app of the same environment as the address. The page Huurklaar > Settings > Desktop app also shows the correct address, with a copy button.
 
 ## One-click linking
 
-The app registers the URL scheme `huurklaar-meldingen://`. "Koppel de app" in Huurklaar (My profile > Notifications) opens this scheme. After you confirm in the app, the app fills in the address and the key in one click. On the Mac, this works after you start the app once from Applications. On Windows, the installer registers the scheme. The app also registers it at every start.
+The app registers the URL scheme `huurklaar-meldingen://`. "Koppel de app" in Huurklaar (Settings > Desktop app) opens this scheme. After you confirm in the app, the app fills in the address and the key in one click. On the Mac, this works after you start the app once from Applications. On Windows, the installer registers the scheme. The app also registers it at every start.
 
 ## Development
 
