@@ -313,9 +313,9 @@ winrt-windows-storage==4!10.0.28000.2957 \
     --hash=sha256:2f05649dc84f772d87b8f17d774f174700ab97a796d7cf33fe3afb98666aebcc \
     --hash=sha256:6db35df6e4e4be5bc08b6eaa32db693126eaab8ee8625c88b5bcf8e652c1e670
     # via win11toast
-winrt-windows-storage-streams==4!10.0.28000.2957 \
-    --hash=sha256:6284341b4b01ab872007def0b8d29bf30d84d46f6922f6e42be1d738d6bf2ff7 \
-    --hash=sha256:e113832320f2e7f8b09cedfb400cb7eaf0ac769ad1f2038ddbe88801497916c4
+winrt-windows-storage-streams==4!10.0.28000.3231 \
+    --hash=sha256:b6ac387a83520ee3c4f27ee728612c108751fcbeaa1af7cddc75e786ec8fe7c3 \
+    --hash=sha256:e50fe31d3e4613ebacb1247e6f9b26483ed0220a7fe900fa363c908066707fbc
     # via
     #   win11toast
     #   winrt-windows-data-xml-dom
