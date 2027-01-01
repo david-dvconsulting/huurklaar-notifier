@@ -289,9 +289,9 @@ winrt-windows-globalization==4!10.0.28000.2957 \
     --hash=sha256:188dfa558bee1b75b5c5f9d12ca1b335501a014e3733bfe884b515c2f5ede4a2 \
     --hash=sha256:9d0b63b245b351310a8b23211860a8a5958be547fa88656a883bcab42be3ef3f
     # via win11toast
-winrt-windows-graphics-imaging==4!10.0.28000.2957 \
-    --hash=sha256:af6f0b463cb0588b014e0a0c82d76e27c73be372d06d6cb2c25b63c573b204ac \
-    --hash=sha256:c73b020093a2bfaa42fee0fa1f92a3b72ef363452a9a3cb147b44ad07bcc5a11
+winrt-windows-graphics-imaging==4!10.0.28000.3231 \
+    --hash=sha256:302b8568c3b0a390754a5bc2c9d98f41173014833330d858da354181cf6ec0dd \
+    --hash=sha256:6f2d16de15172470a97e97e141839eb6d35c329588f7672b119d8c6060ddf783
     # via win11toast
 winrt-windows-media-core==4!10.0.28000.2957 \
     --hash=sha256:44670b9bf9f6d06a4d99573de7655de651e63f56ab070bfaee5fc7100db620ec \
