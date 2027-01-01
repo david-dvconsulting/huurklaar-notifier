@@ -8,3 +8,7 @@ updates:
       # Maandelijks: elke Dependabot-PR start CI en release-locks.yml op macOS en Windows.
       interval: monthly
     open-pull-requests-limit: 5
+    groups:
+      # De winrt-pakketten eisen dezelfde versie van elkaar. Eén PR per pakket kan daarom nooit installeren.
+      winrt:
+        patterns: ["winrt-*"]
